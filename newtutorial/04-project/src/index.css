@@ -1,27 +1,124 @@
-:root {
-  --primary-color: #3498db;
-  --primary-light: #5dade2;
-  --primary-dark: #2980b9;
-  --secondary-color: #2ecc71;
-  --secondary-light: #58d68d;
-  --secondary-dark: #27ae60;
-  --font-family: 'Segoe UI', sans-serif;
-  --font-size: 1rem;
-  --font-weight: 400;
-  --spacing-unit: 1rem;
-  --spacing-small: calc(var(--spacing-unit) * 0.5);
-  --spacing-large: calc(var(--spacing-unit) * 2);
-  --border-radius: 4px;
-  --border-width: 1px;
-  --border-color: #ddd;
-  --transition-duration: 0.3s;
-  --transition-timing: ease-in-out;
-  --shadow-color: rgba(0, 0, 0, 0.1);
-  --shadow-offset: 0 2px 4px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .parent {
-  height: 100vh;
+  min-height: 100vh;
   width: 100%;
   background-color: #111;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  height: 330 px;
+  width: 280 px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 30 px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.card .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30 px;
+
+}
+
+.top img {
+  height: 30 px;
+  width: 30px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  padding: 2px;
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadada;
+  padding: 4px 8px;
+  font-size: 8px;
+  border-radius: 5px;
+  gap: 3px;
+  background-color: #dadada;
+  color: #b1b1b1;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #d7d7d7ce;
+  padding-top: 10px 0;
+}
+
+.center {
+  background-color: ;
+
+}
+
+.center h3 {
+  font-size: 17 px;
+  font-weight: 500;
+}
+
+.center h3 span {
+  font-size: 9 px;
+  font-family: 400;
+  color: #8b8b8b;
+}
+
+.center h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.center .tag {
+  font: size 12px;
+  background-color: #dadada;
+  color: #111;
+  font-weight: 500;
+  padding: 3px;
+  margin-top: 10 px;
+  display: flex;
+  gap: 5px;
+
+}
+
+.center .tag h4 {
+  font-size: 10 px;
+  background-color: #dadada;
+  color: #111;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 3px;
+  color: #111;
+}
+
+.bottom .button {
+  background-color: black;
+  color: white;
+  padding: 5px 10 px;
+  border: none;
+  border-radius: 5px;
+  column-width: 600;
+
+}
+
+.bottom h3 {
+  font-size: 17px;
+}
+
+.bottom p {
+  font-size: 10 px;
+  color: #8b8b8b;
 }

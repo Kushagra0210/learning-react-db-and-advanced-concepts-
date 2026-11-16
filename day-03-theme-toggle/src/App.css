@@ -1,0 +1,49 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.light {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.dark {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border: 1px solid currentColor;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.theme-icon {
+  font-size: 48px;
+}
+
+.card button {
+  padding: 12px 20px;
+  border: 2px solid currentColor;
+  border-radius: 10px;
+  background-color: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.card button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.hint {
+  margin-top: 20px;
+  font-size: 14px;
+}
