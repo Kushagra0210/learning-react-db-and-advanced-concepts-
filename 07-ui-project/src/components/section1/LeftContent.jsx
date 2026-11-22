@@ -1,9 +1,11 @@
-import React from 'react'
 
+import Arrow from './Arrow'
+import Herotext from './Herotext'
 const LeftContent = () => {
     return (
-        <div className='h-full w-1/4  bg-blue-600'>
-
+        <div className='h-full w-1/3 flex flex-col justify-between  '>
+            <Herotext />
+            <Arrow />
         </div>
     )
 }
