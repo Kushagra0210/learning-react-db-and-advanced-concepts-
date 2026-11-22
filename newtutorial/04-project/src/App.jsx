@@ -103,8 +103,6 @@ const App = () => {
       location: "Mumbai, India"
     }
   ];
-
-
   return (
     <div className='parent'>
       {jobOpenings.map(function (elem, idx) {
@@ -115,5 +113,4 @@ const App = () => {
     </div>
   )
 }
-
 export default App

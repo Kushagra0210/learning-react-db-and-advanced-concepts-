@@ -1,9 +1,9 @@
-import '../styles/Header.css'
+import styles from './Header.module.css'
 const Header = () => {
     return (
-        <div className='header'>
-            <h3> hahahahaha</h3>
-            <button>login</button>
+        <div className={styles.header}>
+            <h3 className={styles.logo}> hahahahaha</h3>
+            <button className={styles.btn}>login</button>
         </div>
     )
 }
